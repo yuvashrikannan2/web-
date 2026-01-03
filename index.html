@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Yuvashri - Full Stack Developer Portfolio</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Arial', sans-serif; 
+            line-height: 1.6; 
+            color: #333;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        /* Colorful gradient backgrounds */
+        .hero { 
+            height: 100vh; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            text-align: center; 
+            color: white;
+            position: relative;
+        }
+        .hero h1 { font-size: 4rem; margin-bottom: 1rem; animation: glow 2s ease-in-out infinite alternate; }
+        .hero p { font-size: 1.5rem; margin-bottom: 2rem; }
+        @keyframes glow { from { text-shadow: 0 0 20px #fff; } to { text-shadow: 0 0 30px #ff6b6b; } }
+        nav { 
+            position: fixed; top: 0; width: 100%; background: rgba(0,0,0,0.9); z-index: 1000; 
+            padding: 1rem 0; transition: 0.3s;
+        }
+        nav ul { list-style: none; display: flex; justify-content: center; }
+        nav li { margin: 0 1.5rem; }
+        nav a { color: white; text-decoration: none; font-weight: bold; padding: 0.5rem 1rem; border-radius: 25px; transition: 0.3s; }
+        nav a:hover { background: #ff6b6b; transform: scale(1.1); }
+        section { padding: 5rem 2rem; min-height: 100vh; }
+        #about { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white; }
+        #skills { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        #projects { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        #contact { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); color: white; }
+        .skills-grid, .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .skill-card, .project-card { background: rgba(255,255,255,0.9); padding: 2rem; border-radius: 15px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.2); transition: 0.3s; }
+        .skill-card:hover, .project-card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.3); }
+        .progress-bar { background: #ddd; height: 20px; border-radius: 10px; margin: 1rem 0; overflow: hidden; }
+        .progress { height: 100%; background: linear-gradient(90deg, #ff6b6b, #4ecdc4); border-radius: 10px; transition: width 2s ease; }
+        .contact-links { display: flex; justify-content: center; gap: 2rem; margin-top: 2rem; }
+        .contact-links a { color: white; font-size: 2rem; transition: 0.3s; }
+        .contact-links a:hover { transform: translateY(-5px) scale(1.2); }
+        @media (max-width: 768px) { .hero h1 { font-size: 2.5rem; } nav ul { flex-direction: column; } }
+        /* Floating particles for unique effect */
+        .particles { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; }
+        .particle { position: absolute; background: rgba(255,255,255,0.5); border-radius: 50%; animation: float 6s infinite linear; }
+        @keyframes float { 0% { transform: translateY(100vh) rotate(0deg); opacity: 1; } 100% { transform: translateY(-100px) rotate(360deg); opacity: 0; } }
+    </style>
+</head>
+<body>
+    <nav id="navbar">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="particles" id="particles"></div>
+        <h1>M. Yuvashri</h1>
+        <p>BCA Student & Aspiring Full Stack Developer<br>Airoli, Maharashtra</p>
+    </section>
+
+    <section id="about">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:2rem;">About Me</h2>
+        <p style="max-width:800px; margin:0 auto 2rem; font-size:1.2rem; text-align:center;">
+            M. Yuvashri, a dedicated BCA student from Airoli, Maharashtra, passionate about web development, programming in C++, PHP, JavaScript, Assembly, and SQL, as well as cost accounting and microprocessor concepts. Currently honing skills through daily coding practice, building unique one-page websites, interactive dashboards, and exploring graphic design basics.[memory:11][conversation_history:16]
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:2rem;">Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <i class="fas fa-code" style="font-size:3rem; color:#667eea;"></i>
+                <h3>Frontend</h3>
+                <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-server" style="font-size:3rem; color:#764ba2;"></i>
+                <h3>Backend</h3>
+                <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database" style="font-size:3rem; color:#ff6b6b;"></i>
+                <h3>Database</h3>
+                <div class="progress-bar"><div class="progress" data-width="80%"></div></div>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-paint-brush" style="font-size:3rem; color:#4ecdc4;"></i>
+                <h3>UI/UX</h3>
+                <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:2rem;">Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Interactive Dashboard</h3>
+                <p>Responsive web dashboard with charts and data visualization using JavaScript and PHP.</p>
+            </div>
+            <div class="project-card">
+                <h3>Online Quiz App</h3>
+                <p>Full-stack quiz application with SQL backend, user scoring, and admin panel.</p>
+            </div>
+            <div class="project-card">
+                <h3>E-commerce Prototype</h3>
+                <p>Complete shopping site with login, cart, and payment integration mockups.</p>
+            </div>
+            <div class="project-card">
+                <h3>Java Calculator</h3>
+                <p>Console-based calculator handling arithmetic operations with error handling.[conversation_history:14]</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 style="text-align:center; font-size:2.5rem; margin-bottom:2rem;">Get In Touch</h2>
+        <p style="text-align:center; font-size:1.2rem; margin-bottom:2rem;">Airoli, Maharashtra, India</p>
+        <div class="contact-links">
+            <a href="mailto:your.email@example.com"><i class="fas fa-envelope"></i></a>
+            <a href="https://github.com/yourusername"><i class="fab fa-github"></i></a>
+            <a href="https://instagram.com/yourusername"><i class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com/in/yourusername"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault(); document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').style.background = window.scrollY > 100 ? 'rgba(0,0,0,0.95)' : 'rgba(0,0,0,0.9)';
+        });
+        // Animate progress bars
+        document.querySelectorAll('.progress').forEach(bar => {
+            bar.style.width = bar.dataset.width;
+        });
+        // Floating particles
+        function createParticle() {
+            const particle = document.createElement('div'); particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%'; particle.style.width = particle.style.height = Math.random() * 10 + 5 + 'px';
+            particle.style.animationDuration = Math.random() * 3 + 3 + 's'; document.getElementById('particles').appendChild(particle);
+            setTimeout(() => particle.remove(), 6000);
+        }
+        setInterval(createParticle, 300);
+    </script>
+</body>
+</html>
